@@ -30,6 +30,7 @@ GET /<nusnetId>/profile
 PUT /<nusnetId>/timetable
 - Params:
   - queryString
+  - year
   - semester
 - Return 204 no_content
 
