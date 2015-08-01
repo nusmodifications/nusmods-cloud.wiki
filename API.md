@@ -1,3 +1,5 @@
+**IMPORTANT**: For all the endpoints matching `/<nusnetId>/*`, have to make sure that the NUSMods token belongs to the user with nusnetId!
+
 ```
 GET /auth
 - Params:
