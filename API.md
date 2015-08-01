@@ -75,7 +75,7 @@ POST /<nusetId>/friends/remove
 - Returns:
   - 204 no_content
 
-GET /<nusnetId>/friends/pending_invites
+GET /<nusnetId>/friends/pending_sent_requests
 - Desc:
   - Returns the list of people that the user has invited to add but not yet approved.
 - Returns:
@@ -85,7 +85,7 @@ GET /<nusnetId>/friends/pending_invites
     }
   ]
 
-GET /<nusnetId>/friends/pending_requests
+GET /<nusnetId>/friends/pending_received_requests
 - Desc:
   - Returns the pending requests received.
 - Returns:
