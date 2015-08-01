@@ -42,7 +42,7 @@ GET /<nusnetId>/timetable
     "queryString": <queryString>
   }
 
-GET /<nusnetId>/friendsTimetable
+GET /<nusnetId>/friends/timetable
 - Params: 
   - semester
 - Returns:
@@ -63,27 +63,29 @@ GET /<nusnetId>/friendsTimetable
     }
   ]
 
-POST /<nusnetId>/addFriend
+POST /<nusnetId>/friends/add
 - Params:
   - friendNusnetId
 - Returns:
   - 204 no_content
 
-POST /<nusetId>/unfriend
+POST /<nusetId>/friends/remove
 - Params: 
   -friendNusnetId
 - Returns:
   - 204 no_content
 
-GET /<nusnetId>/pendingInvitations
+GET /<nusnetId>/friends/pending_invites
 - Desc:
-  - Returns the list of people that the user has request to add but not yet get approved.
+  - Returns the list of people that the user has invited to add but not yet approved.
 - Returns:
   - [
-    <nusnetId>
+    {
+      "nusnetId": <nusnetId>,
+    }
   ]
 
-GET /<nusnetId>/pendingRequests
+GET /<nusnetId>/friends/pending_requests
 - Desc:
   - Returns the pending requests received.
 - Returns:
@@ -94,12 +96,12 @@ GET /<nusnetId>/pendingRequests
     }
   ]
 
-POST /<nusnetId>/acceptRequest
+POST /<nusnetId>/friends/accept_request
 - Params: 
   - friendNusnetId
 - Returns: 204 no_content
 
-POST /<nusnetId>/rejectRequest
+POST /<nusnetId>/friends/reject_request
 - Params:
   - friendNusnetId
 - Returns: 204 no_content
