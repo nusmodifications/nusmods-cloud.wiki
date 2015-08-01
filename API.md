@@ -35,15 +35,18 @@ PUT /<nusnetId>/timetable
 
 GET /<nusnetId>/timetable
 - Params:
+  - year (e.g. '2015-2016')
   - semester
 - Returns:
   - {
+    "year": <year>,
     "semester": <semester>,
     "queryString": <queryString>
   }
 
 GET /<nusnetId>/friends/timetable
 - Params: 
+  - year
   - semester
 - Returns:
   - [
@@ -57,6 +60,7 @@ GET /<nusnetId>/friends/timetable
       "secondMajor": <secondMajor>,
       "matriculationYear": <matriculationYear>,
       "timetable": {
+        "year": <year>,
         "semester": <semester>,
         "queryString": <queryString>
       }
