@@ -30,7 +30,7 @@ GET /<nusnetId>/profile
 PUT /<nusnetId>/timetable
 - Params:
   - queryString
-  - year
+  - year (e.g. '2015-2016')
   - semester
 - Return 204 no_content
 
@@ -47,7 +47,7 @@ GET /<nusnetId>/timetable
 
 GET /<nusnetId>/friends/timetable
 - Params: 
-  - year
+  - year (e.g. '2015-2016')
   - semester
 - Returns:
   - [
