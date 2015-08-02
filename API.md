@@ -45,6 +45,21 @@ GET /<nusnetId>/timetable
     "queryString": <queryString>
   }
 
+GET /<nusnetId>/friends
+- Returns:
+  - [
+    {
+      "nusnetId": <nusnetId>,
+      "name": <name>,
+      "email": <email>,
+      "gender": <gender>,
+      "faculty": <faculty>,
+      "firstMajor": <firstMajor>,
+      "secondMajor": <secondMajor>,
+      "matriculationYear": <matriculationYear>,
+    }
+  ]
+
 GET /<nusnetId>/friends/timetable
 - Params: 
   - year (e.g. '2015-2016')
