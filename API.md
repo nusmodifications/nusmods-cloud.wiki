@@ -43,6 +43,23 @@ Hits IVLE /Validate to verify validity of ID and token
 }
 ```
 
+## GET users/:nusnetId/timetables
+#### Returns:
+```
+{
+  "timetables": [
+    {
+      "semester": "2015-2016/sem1",
+      "lessons": "CS3230[LEC]=2&CS3244[LEC]=1&CS3244[TUT]=2&CS3216[LEC]=1&CS3216[TUT]=1&CS2106[LAB]=2&CS2106[LEC]=1&CS2106[TUT]=8&CS2102[LEC]=1&CS2102[TUT]=10&CS2309[LEC]=1&CS2309[TUT]=1&CP3200="
+    },
+    {
+      "semester": "2015-2016/sem2",
+      "lessons": ""
+    }
+  ]
+}
+```
+
 ## POST users/:nusnetId/timetables
 #### Params:
 * `semester`
