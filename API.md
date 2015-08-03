@@ -126,4 +126,11 @@ POST /<nusnetId>/friends/reject_request
 - Params:
   - friendNusnetId
 - Returns: 204 no_content
+
+POST /<nusnetId>/friends/cancel_request
+- Description:
+  - Cancel a friend request that has been sent out
+- Params:
+  - friendNusnetId
+- Returns: 204 no_content
 ```
