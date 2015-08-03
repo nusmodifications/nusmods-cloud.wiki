@@ -75,10 +75,7 @@ Hits IVLE /Validate to verify validity of ID and token
 }
 ```
 
-## GET /users/:nusnetId/timetables
-#### Params:
-* semester
-
+## GET /users/:nusnetId/timetables/*semester
 #### Returns:
 ```
 {
