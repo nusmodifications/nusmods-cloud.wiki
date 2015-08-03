@@ -63,6 +63,9 @@ Hits IVLE /Validate to verify validity of ID and token
 }
 ```
 
+
+
+## Not implemented yet:
 ```
 GET /timetable
 - Params:
