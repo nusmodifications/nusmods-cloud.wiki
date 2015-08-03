@@ -1,40 +1,70 @@
 **IMPORTANT**: For all the endpoints matching `/<nusnetId>/*`, have to make sure that the NUSMods token belongs to the user with nusnetId!
 
+
+## GET /auth
+##### Params:
+* `nusnetId`
+* `ivleToken`
+
+##### Description:
+Hits IVLE /Validate to verify validity of ID and token
+##### Returns:
 ```
-GET /auth
-- Params:
-  - nusnetId
-  - ivleToken
-- Desc:
-  - Hits IVLE /Profile_View to verify validity of ID and token
-- Returns:
-  - {
-    nusmodsToken: <token>    
+{
+  "userProfile": {
+    "nusnetId": "a0130195",
+    "name": "LIU XINAN",
+    "email": "xinan@u.nus.edu",
+    "gender": "Male",
+    "faculty": "School of Computing",
+    "firstMajor": "Computer Science (Hons)",
+    "secondMajor": "",
+    "matriculationYear": "2014",
+    "accessToken": "45DBikFa39rVqNDzycy/t5VO5pxJTacCuuDya0On054="
   }
+}
+```
 
-GET /<nusnetId>/profile
-- Headers:
-  - nusmodsToken
-- Returns:
-  - {
-      "nusnetId": <nusnetId>,
-      "name": <name>,
-      "email": <email>,
-      "gender": <gender>,
-      "faculty: <faculty>,
-      "firstMajor": <firstMajor>,
-      "secondMajor: <secondMajor>,
-      "matriculationYear": <matriculationYear>,
-    }
 
-PUT /<nusnetId>/timetable
-- Params:
-  - queryString
-  - year (e.g. '2015-2016')
-  - semester
-- Return 204 no_content
+## GET /users/profile
+#### Headers:
+* nusnetId
+* accessToken
 
-GET /<nusnetId>/timetable
+#### Returns:
+```
+{
+  "userProfile": {
+    "nusnetId": "a0130195",
+    "name": "LIU XINAN",
+    "email": "xinan@u.nus.edu",
+    "gender": "Male",
+    "faculty": "School of Computing",
+    "firstMajor": "Computer Science (Hons)",
+    "secondMajor": "",
+    "matriculationYear": "2014",
+    "accessToken": "45DBikFa39rVqNDzycy/t5VO5pxJTacCuuDya0On054="
+  }
+}
+```
+
+## POST /timetable
+#### Params:
+* semester
+* lessons
+
+#### Returns:
+```
+{
+  "timetable": {
+    "semester": "2015-2016/sem1",
+    "lessons": "CS3230[LEC]=2&CS3244[LEC]=1&CS3244[TUT]=2"
+  }
+}
+```
+
+```
+GET /timetable
 - Params:
   - year (e.g. '2015-2016')
   - semester
@@ -112,8 +142,7 @@ GET /<nusnetId>/friends/pending_received_requests
   - [
     {
       "nusnetId": <nusnetId>,
-      "name": <name>,
-      "created_at": "2015-08-02T08:48:00+0000"
+      "name": <name>
     }
   ]
 
@@ -123,13 +152,6 @@ POST /<nusnetId>/friends/accept_request
 - Returns: 204 no_content
 
 POST /<nusnetId>/friends/reject_request
-- Params:
-  - friendNusnetId
-- Returns: 204 no_content
-
-POST /<nusnetId>/friends/cancel_request
-- Description:
-  - Cancel a friend request that has been sent out
 - Params:
   - friendNusnetId
 - Returns: 204 no_content
