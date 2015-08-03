@@ -112,7 +112,8 @@ GET /<nusnetId>/friends/pending_received_requests
   - [
     {
       "nusnetId": <nusnetId>,
-      "name": <name>
+      "name": <name>,
+      "created_at": "2015-08-02T08:48:00+0000"
     }
   ]
 
