@@ -28,8 +28,8 @@ Hits IVLE /Validate to verify validity of ID and token
 
 ## GET /users/profile
 #### Headers:
-* nusnetId
-* accessToken
+* `nusnetId`
+* `accessToken`
 
 #### Returns:
 ```
@@ -50,8 +50,8 @@ Hits IVLE /Validate to verify validity of ID and token
 
 ## POST /timetable
 #### Params:
-* semester
-* lessons
+* `semester`
+* `lessons`
 
 #### Returns:
 ```
