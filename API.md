@@ -48,7 +48,7 @@ Hits IVLE /Validate to verify validity of ID and token
 }
 ```
 
-## POST /timetable
+## POST /timetables/save
 #### Params:
 * `semester`
 * `lessons`
@@ -65,19 +65,23 @@ Hits IVLE /Validate to verify validity of ID and token
 
 
 
+
+```
+## GET /timetables
+#### Params:
+* semester
+#### Returns:
+```
+{
+  "timetable": {
+    "semester": "2015-2016/sem1",
+    "lessons": "CS3230[LEC]=2&CS3244[LEC]=1&CS3244[TUT]=2"
+  }
+}
+```
+
 ## Not implemented yet:
 ```
-GET /timetable
-- Params:
-  - year (e.g. '2015-2016')
-  - semester
-- Returns:
-  - {
-    "year": <year>,
-    "semester": <semester>,
-    "queryString": <queryString>
-  }
-
 GET /<nusnetId>/friends
 - Returns:
   - [
