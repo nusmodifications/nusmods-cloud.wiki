@@ -1,4 +1,4 @@
-**IMPORTANT**: For all the endpoints matching `/<nusnetId>/*`, have to make sure that the NUSMods token belongs to the user with nusnetId!
+**IMPORTANT**: All the endpoints except `users/auth` needs to have `nusnetId` and `accessToken` in the headers.
 
 
 ## GET /auth
