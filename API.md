@@ -1,7 +1,6 @@
-**IMPORTANT**: All the endpoints except `users/auth` needs to have `nusnetId` and `accessToken` in the headers.
+**IMPORTANT**: All the endpoints except `users/auth` needs to have a `Authorization` header which contains the `accessToken` of the user.
 
-
-## GET /users/auth
+## POST /users
 ##### Params:
 * `nusnetId`
 * `ivleToken`
@@ -26,11 +25,7 @@ Hits IVLE /Validate to verify validity of ID and token
 ```
 
 
-## GET /users/profile
-#### Headers:
-* `nusnetId`
-* `accessToken`
-
+## GET /users/:nusnetId
 #### Returns:
 ```
 {
@@ -48,7 +43,7 @@ Hits IVLE /Validate to verify validity of ID and token
 }
 ```
 
-## POST /timetables/save
+## POST users/:nusnetId/timetables
 #### Params:
 * `semester`
 * `lessons`
@@ -63,7 +58,7 @@ Hits IVLE /Validate to verify validity of ID and token
 }
 ```
 
-## GET /timetables
+## GET /users/:nusnetId/timetables
 #### Params:
 * semester
 
