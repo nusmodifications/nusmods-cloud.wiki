@@ -1,7 +1,7 @@
 **IMPORTANT**: All the endpoints except `users/auth` needs to have `nusnetId` and `accessToken` in the headers.
 
 
-## GET /auth
+## GET /users/auth
 ##### Params:
 * `nusnetId`
 * `ivleToken`
