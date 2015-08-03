@@ -66,6 +66,7 @@ Hits IVLE /Validate to verify validity of ID and token
 ## GET /timetables
 #### Params:
 * semester
+
 #### Returns:
 ```
 {
