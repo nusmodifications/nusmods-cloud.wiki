@@ -183,3 +183,31 @@ If deleting a friend:
 ```
 
 ## GET /:nusnetId/friends/timetable
+#### Returns:
+```
+{
+  "type": "friendsTimetables",
+  "data": [
+    {
+      "nusnetId": "a0987654",
+      "name": "Tay Yang Shun",
+      "email": "yang.shun@u.nus.edu",
+      "gender": "Male",
+      "faculty": "School of Computing",
+      "firstMajor": "Computer Science (Hons)",
+      "secondMajor": "",
+      "matriculationYear": "2010",
+      "timetables": [
+        {
+          "semester": "2015-2016/sem1",
+          "lessons": "CS3230[LEC]=2&CS3244[LEC]=1&CS3244[TUT]=2"
+        },
+        {
+          "semester": "2015-2016/sem2",
+          "lessons": ""
+        }
+      ]
+    }
+  ]
+}
+```
