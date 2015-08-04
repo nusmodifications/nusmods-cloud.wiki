@@ -11,7 +11,7 @@ Hits IVLE /Validate to verify validity of ID and token
 ```
 {
   "userProfile": {
-    "nusnetId": "a0130195",
+    "nusnetId": "a123456",
     "name": "LIU XINAN",
     "email": "xinan@u.nus.edu",
     "gender": "Male",
