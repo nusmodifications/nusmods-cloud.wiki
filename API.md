@@ -2,7 +2,6 @@
 
 ## POST /users
 ##### Params:
-* `nusnetId`
 * `ivleToken`
 
 ##### Description:
