@@ -25,8 +25,19 @@ Hits IVLE /Validate to verify validity of ID and token
 ```
 
 
+## PUT /users/:nusnetId
+##### Description:
+Logout the user.
+##### Returns:
+```
+{
+  "type": "Logged out"
+}
+```
+
+
 ## GET /users/:nusnetId
-#### Returns:
+##### Returns:
 ```
 {
   "type": "userProfile",
@@ -45,7 +56,7 @@ Hits IVLE /Validate to verify validity of ID and token
 ```
 
 ## GET users/:nusnetId/timetables
-#### Returns:
+##### Returns:
 ```
 {
   "type": "timetables",
@@ -63,11 +74,11 @@ Hits IVLE /Validate to verify validity of ID and token
 ```
 
 ## POST users/:nusnetId/timetables
-#### Params:
+##### Params:
 * `semester`
 * `lessons`
 
-#### Returns:
+##### Returns:
 ```
 {
   "type": "timetable",
@@ -79,7 +90,7 @@ Hits IVLE /Validate to verify validity of ID and token
 ```
 
 ## GET /users/:nusnetId/timetables/*semester
-#### Returns:
+##### Returns:
 ```
 {
   "type": "timetable",
@@ -91,7 +102,7 @@ Hits IVLE /Validate to verify validity of ID and token
 ```
 
 ## GET /:nusnetId/friends
-#### Returns:
+##### Returns:
 ```
 {
   "type": "friendships",
@@ -130,10 +141,10 @@ Hits IVLE /Validate to verify validity of ID and token
 ```
 
 ## POST /:nusnetId/friends
-#### Params:
+##### Params:
 * friendNusnetId
 
-#### Returns:
+##### Returns:
 If adding a friend:
 ```
 {
@@ -161,7 +172,7 @@ If accepting a request:
 ```
 
 ## DELETE /:nusnetId/friends/:friendNusnetId
-#### Returns:
+##### Returns:
 If rejecting a request:
 ```
 {
@@ -182,7 +193,7 @@ If deleting a friend:
 ```
 
 ## GET /:nusnetId/friends/timetable
-#### Returns:
+##### Returns:
 ```
 {
   "type": "friendsTimetables",
